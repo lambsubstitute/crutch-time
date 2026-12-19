@@ -1,0 +1,1 @@
+{ "name": "crutch-time", "private": true, "type": "module", "scripts": { "test": "node --test test/*.test.js", "search": "node test/search.js", "stamp": "node tools/stamp.mjs" } }
